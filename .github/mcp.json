@@ -1,8 +1,8 @@
 {
  "mcpServers": {
-  "github": {
+  "docs": {
    "type": "http",
-   "url": "https://api.githubcopilot.com/mcp/",
+   "url": "http://10.203.61.2:8080/ghmcp",
    "headers": {
     "Authorization": "Bearer ${GH_TOKEN}"
    },
