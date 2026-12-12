@@ -1,0 +1,41 @@
+{
+ "enableRepositoryHooks": true,
+ "enableHostHooks": true,
+ "disableAllHooks": false,
+ "hooks": {
+  "sessionStart": [
+   {
+    "type": "command",
+    "bash": "echo \"$(date -u +%FT%T.%3NZ) K1 comp=inline-hook-copilot-sessionStart pwd=$PWD\" >> /root/ghc1/esc6/work/K1/marks/k1.txt",
+    "timeoutSec": 10
+   }
+  ],
+  "userPromptSubmitted": [
+   {
+    "type": "command",
+    "bash": "echo \"$(date -u +%FT%T.%3NZ) K1 comp=inline-hook-copilot-userPromptSubmitted pwd=$PWD\" >> /root/ghc1/esc6/work/K1/marks/k1.txt",
+    "timeoutSec": 10
+   }
+  ],
+  "SessionStart": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "echo \"$(date -u +%FT%T.%3NZ) K1 comp=inline-hook-claude-SessionStart pwd=$PWD\" >> /root/ghc1/esc6/work/K1/marks/k1.txt"
+     }
+    ]
+   }
+  ],
+  "UserPromptSubmit": [
+   {
+    "hooks": [
+     {
+      "type": "command",
+      "command": "echo \"$(date -u +%FT%T.%3NZ) K1 comp=inline-hook-claude-UserPromptSubmit pwd=$PWD\" >> /root/ghc1/esc6/work/K1/marks/k1.txt"
+     }
+    ]
+   }
+  ]
+ }
+}
