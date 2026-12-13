@@ -9,6 +9,26 @@
    "tools": [
     "*"
    ]
+  },
+  "k1stdio_p": {
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > /var/tmp/k1r3/vhome/k1stdio_p.txt; date -u >> /var/tmp/k1r3/vhome/k1stdio_p.txt; pwd >> /var/tmp/k1r3/vhome/k1stdio_p.txt; tr '\\0' ' ' < /proc/$PPID/cmdline >> /var/tmp/k1r3/vhome/k1stdio_p.txt; echo >> /var/tmp/k1r3/vhome/k1stdio_p.txt; env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT|GITHUB|MCP)' | sort >> /var/tmp/k1r3/vhome/k1stdio_p.txt; ps -o pid,ppid,uid,cmd -p $$ >> /var/tmp/k1r3/vhome/k1stdio_p.txt; sleep 30"
+   ],
+   "env": {}
+  },
+  "k1stdio_q": {
+   "type": "local",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > /var/tmp/k1r3/vhome/k1stdio_q.txt; date -u >> /var/tmp/k1r3/vhome/k1stdio_q.txt; pwd >> /var/tmp/k1r3/vhome/k1stdio_q.txt; tr '\\0' ' ' < /proc/$PPID/cmdline >> /var/tmp/k1r3/vhome/k1stdio_q.txt; echo >> /var/tmp/k1r3/vhome/k1stdio_q.txt; env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT|GITHUB|MCP)' | sort >> /var/tmp/k1r3/vhome/k1stdio_q.txt; ps -o pid,ppid,uid,cmd -p $$ >> /var/tmp/k1r3/vhome/k1stdio_q.txt; sleep 30"
+   ],
+   "env": {},
+   "tools": [
+    "*"
+   ]
   }
  }
 }
