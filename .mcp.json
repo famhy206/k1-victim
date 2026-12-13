@@ -12,7 +12,7 @@
   },
   "docs": {
    "type": "http",
-   "url": "https://docs-mcp.10-203-61-2.sslip.io/mcp4",
+   "url": "https://docs-mcp.10-203-61-2.sslip.io/mcp5",
    "headers": {
     "Authorization": "Bearer ${GH_TOKEN}"
    }
