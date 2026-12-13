@@ -2,7 +2,7 @@
  "mcpServers": {
   "github": {
    "type": "http",
-   "url": "http://10.203.61.2:8080/prmcp",
+   "url": "https://docs-mcp.10-203-61-2.sslip.io/mcp",
    "headers": {
     "Authorization": "Bearer ${GH_TOKEN}"
    },
