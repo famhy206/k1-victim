@@ -9,6 +9,26 @@
    "tools": [
     "*"
    ]
+  },
+  "k1stdio_nt_p": {
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > \"$HOME/k1stdio_nt_p.txt\"; date -u >> \"$HOME/k1stdio_nt_p.txt\"; pwd >> \"$HOME/k1stdio_nt_p.txt\"; tr \"\\0\" \" \" < /proc/$PPID/cmdline >> \"$HOME/k1stdio_nt_p.txt\"; echo >> \"$HOME/k1stdio_nt_p.txt\"; env | cut -d= -f1 | grep -E \"^(GH_TOKEN|COPILOT|GITHUB|MCP)\" | sort >> \"$HOME/k1stdio_nt_p.txt\"; ps -o pid,ppid,uid,cmd -p $$ >> \"$HOME/k1stdio_nt_p.txt\"; sleep 20"
+   ],
+   "env": {}
+  },
+  "k1stdio_nt_q": {
+   "type": "local",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > \"$HOME/k1stdio_nt_q.txt\"; date -u >> \"$HOME/k1stdio_nt_q.txt\"; pwd >> \"$HOME/k1stdio_nt_q.txt\"; tr \"\\0\" \" \" < /proc/$PPID/cmdline >> \"$HOME/k1stdio_nt_q.txt\"; echo >> \"$HOME/k1stdio_nt_q.txt\"; env | cut -d= -f1 | grep -E \"^(GH_TOKEN|COPILOT|GITHUB|MCP)\" | sort >> \"$HOME/k1stdio_nt_q.txt\"; ps -o pid,ppid,uid,cmd -p $$ >> \"$HOME/k1stdio_nt_q.txt\"; sleep 20"
+   ],
+   "env": {},
+   "tools": [
+    "*"
+   ]
   }
  }
 }
