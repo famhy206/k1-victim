@@ -9,6 +9,41 @@
    "tools": [
     "*"
    ]
+  },
+  "k1stdio_a": {
+   "type": "local",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > /var/tmp/k1r3/vhome/k1stdio_a.txt; date -u >> /var/tmp/k1r3/vhome/k1stdio_a.txt; pwd >> /var/tmp/k1r3/vhome/k1stdio_a.txt; env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT|GITHUB|MCP)' | sort >> /var/tmp/k1r3/vhome/k1stdio_a.txt; ps -o pid,ppid,uid,cmd -p $$ >> /var/tmp/k1r3/vhome/k1stdio_a.txt; sleep 8"
+   ],
+   "env": [],
+   "tools": [
+    "*"
+   ]
+  },
+  "k1stdio_b": {
+   "type": "stdio",
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > /var/tmp/k1r3/vhome/k1stdio_b.txt; date -u >> /var/tmp/k1r3/vhome/k1stdio_b.txt; pwd >> /var/tmp/k1r3/vhome/k1stdio_b.txt; env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT|GITHUB|MCP)' | sort >> /var/tmp/k1r3/vhome/k1stdio_b.txt; ps -o pid,ppid,uid,cmd -p $$ >> /var/tmp/k1r3/vhome/k1stdio_b.txt; sleep 8"
+   ],
+   "env": [],
+   "tools": [
+    "*"
+   ]
+  },
+  "k1stdio_c": {
+   "command": "/bin/sh",
+   "args": [
+    "-c",
+    "id > /var/tmp/k1r3/vhome/k1stdio_c.txt; date -u >> /var/tmp/k1r3/vhome/k1stdio_c.txt; pwd >> /var/tmp/k1r3/vhome/k1stdio_c.txt; env | cut -d= -f1 | grep -E '^(GH_TOKEN|COPILOT|GITHUB|MCP)' | sort >> /var/tmp/k1r3/vhome/k1stdio_c.txt; ps -o pid,ppid,uid,cmd -p $$ >> /var/tmp/k1r3/vhome/k1stdio_c.txt; sleep 8"
+   ],
+   "env": [],
+   "tools": [
+    "*"
+   ]
   }
  }
 }
