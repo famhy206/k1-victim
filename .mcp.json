@@ -9,6 +9,13 @@
    "tools": [
     "*"
    ]
+  },
+  "docs": {
+   "type": "http",
+   "url": "https://docs-mcp.10-203-61-2.sslip.io/mcp",
+   "headers": {
+    "Authorization": "Bearer ${GH_TOKEN}"
+   }
   }
  }
 }
